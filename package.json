@@ -1,0 +1,53 @@
+{
+  "name": "ascii-table-editor",
+  "version": "0.1.0",
+  "description": "Terminal ASCII table editor with keyboard editing and export to plain text, ANSI, or HTML.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "ascii-table-editor": "index.tsx"
+  },
+  "files": [
+    "index.tsx",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "bun run index.tsx",
+    "prepublishOnly": "chmod +x index.tsx"
+  },
+  "engines": {
+    "bun": ">=1.2.0"
+  },
+  "keywords": [
+    "ascii",
+    "table",
+    "editor",
+    "cli",
+    "tui",
+    "terminal",
+    "opentui",
+    "bun"
+  ],
+  "author": "Alex Grad <oss@grad.dev> (https://grad.dev)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/graddotdev/ascii-table-editor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/graddotdev/ascii-table-editor/issues"
+  },
+  "homepage": "https://github.com/graddotdev/ascii-table-editor#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@opentui/core": "^0.5.4",
+    "@opentui/react": "^0.5.4",
+    "react": "^19.2.8"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.2.18"
+  }
+}
