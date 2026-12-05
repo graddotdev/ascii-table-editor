@@ -29,7 +29,7 @@
     "opentui",
     "bun"
   ],
-  "author": "Alex Grad <oss@grad.dev> (https://grad.dev)",
+  "author": "Alex Grad <git@grad.dev> (https://grad.dev)",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/graddotdev/ascii-table-editor.git"
